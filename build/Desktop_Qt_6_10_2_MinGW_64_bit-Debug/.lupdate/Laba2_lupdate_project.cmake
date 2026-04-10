@@ -1,0 +1,11 @@
+set(lupdate_project_file "D:/Laba2/CMakeLists.txt")
+set(lupdate_translations "D:/Laba2/Laba2_ru_RU.ts")
+set(lupdate_include_paths "")
+set(lupdate_sources "")
+set(lupdate_subproject_count 1)
+
+set(lupdate_subproject1_source_dir "D:/Laba2")
+set(lupdate_subproject1_include_paths "D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/include;C:/QT/6.10.2/mingw_64/include/QtCore;C:/QT/6.10.2/mingw_64/include;C:/QT/6.10.2/mingw_64/mkspecs/win32-g++;C:/QT/6.10.2/mingw_64/include;C:/QT/6.10.2/mingw_64/include/QtWidgets;C:/QT/6.10.2/mingw_64/include;C:/QT/6.10.2/mingw_64/include/QtGui;C:/QT/6.10.2/mingw_64/include")
+set(lupdate_subproject1_sources "D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/mocs_compilation.cpp;main.cpp;Sequence.h;DynamicArray.h;ArraySequence.h;LinkedList.h;LinkedListSequence.h;SegmentedList.h;ZipUnzip.h;MapUtils.h;Exceptions.h;MainWindowInt.h;MainWindowDouble.h;MainWindowChar.h;MainWindowString.h;Center.h;SequenceException.h;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/Laba2_translations.qrc;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_ru_RU.qm;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_Laba2_translations.cpp;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/timestamp;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_ru_RU.qm.rule;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_Laba2_translations.cpp.rule;D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/timestamp.rule")
+set(lupdate_subproject1_excluded "")
+set(lupdate_subproject1_autogen_dir "D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen")

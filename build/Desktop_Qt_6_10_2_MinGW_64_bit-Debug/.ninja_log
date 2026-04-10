@@ -1,0 +1,20 @@
+# ninja log v6
+9	178	7971984669092719	Laba2_ru_RU.qm	8826aa8ca871f009
+30	144	7974694676942716	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/mocs_compilation.cpp	b1795e0ba9b2b7af
+220	603	7974601133687493	CMakeFiles/Laba2.dir/Laba2_autogen/mocs_compilation.cpp.obj	4894f951b62d9442
+30	144	7974694676942716	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/timestamp	b1795e0ba9b2b7af
+9	178	7971984669092719	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_ru_RU.qm	8826aa8ca871f009
+30	144	7974694676942716	Laba2_autogen/timestamp	b1795e0ba9b2b7af
+30	144	7974694676942716	Laba2_autogen/mocs_compilation.cpp	b1795e0ba9b2b7af
+812	918	7971984676523537	.qt/rcc/qrc_Laba2_translations.cpp	7691d0551d1e5a1f
+812	918	7971984676523537	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_Laba2_translations.cpp	7691d0551d1e5a1f
+927	1064	7971984676843584	CMakeFiles/Laba2.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_Laba2_translations.cpp.obj	694b47abc6192b6b
+145	8065	7974694678132210	CMakeFiles/Laba2.dir/main.cpp.obj	8eda49e20a23b808
+363	8683	7973525171994213	CMakeFiles/Laba2.dir/mainwindow.cpp.obj	d7b184c21b72b82
+8065	11109	7974694757320549	Laba2.exe	cf755fd5b8502fc7
+90	375	7975257291338287	Laba2_autogen/timestamp	b1795e0ba9b2b7af
+90	375	7975257291338287	Laba2_autogen/mocs_compilation.cpp	b1795e0ba9b2b7af
+90	375	7975257291338287	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/timestamp	b1795e0ba9b2b7af
+90	375	7975257291338287	D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Laba2_autogen/mocs_compilation.cpp	b1795e0ba9b2b7af
+378	14201	7975257294218119	CMakeFiles/Laba2.dir/main.cpp.obj	8eda49e20a23b808
+14201	17631	7975257432456398	Laba2.exe	cf755fd5b8502fc7

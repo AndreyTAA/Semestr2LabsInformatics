@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-cf0475830d588543c466.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Laba2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Laba2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Laba2-Debug-896cef74b296beb66641.json",
+					"name" : "Laba2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Laba2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Laba2_autogen-Debug-50a2daec0ec6beab8ad5.json",
+					"name" : "Laba2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Laba2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Laba2_autogen_timestamp_deps-Debug-5e39e8415d6685cae08a.json",
+					"name" : "Laba2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Laba2_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Laba2_lrelease-Debug-c1265a8cd86003abed16.json",
+					"name" : "Laba2_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Laba2_lupdate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Laba2_lupdate-Debug-08e07109dd07649896e7.json",
+					"name" : "Laba2_lupdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Debug-a091272b357fbb83ca76.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_translations-Debug-ce9601dd0e6aacb9107e.json",
+					"name" : "update_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Laba2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug",
+		"source" : "D:/Laba2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
