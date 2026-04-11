@@ -1,0 +1,51 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"D:/\u2568\u042f\u2564\u0410\u2568\u255b\u2568\u2502\u2564\u0410\u2568\u2591\u2568\u255d\u2568\u255d\u2564\u041b/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include",
+						"D:/\u2568\u042f\u2564\u0410\u2568\u255b\u2568\u2502\u2564\u0410\u2568\u2591\u2568\u255d\u2568\u255d\u2564\u041b/CLion 2025.3.1/bin/mingw/include",
+						"D:/\u2568\u042f\u2564\u0410\u2568\u255b\u2568\u2502\u2564\u0410\u2568\u2591\u2568\u255d\u2568\u255d\u2564\u041b/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed",
+						"D:/\u2568\u042f\u2564\u0410\u2568\u255b\u2568\u2502\u2564\u0410\u2568\u2591\u2568\u255d\u2568\u255d\u2564\u041b/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include"
+					],
+					"linkDirectories" : [],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : []
+				},
+				"path" : "D:/\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u044b/CLion 2025.3.1/bin/mingw/bin/gcc.exe",
+				"version" : "13.1.0"
+			},
+			"language" : "C",
+			"sourceFileExtensions" : 
+			[
+				"c",
+				"m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"implicit" : {},
+				"path" : "D:/\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u044b/CLion 2025.3.1/bin/mingw/bin/windres.exe"
+			},
+			"language" : "RC",
+			"sourceFileExtensions" : 
+			[
+				"rc",
+				"RC"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}
