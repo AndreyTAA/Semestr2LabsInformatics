@@ -3,7 +3,7 @@
 
 #include <stdexcept>
 #include <iostream>
-#include "Exceptions.h"
+#include "SequenceException.h"
 
 template<typename T>
 class LinkedList {

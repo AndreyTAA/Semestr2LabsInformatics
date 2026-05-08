@@ -1,22 +1,19 @@
-#include "Center.h"
+#include <QApplication>
+#include "authdialog.h"
+#include "mainwindow.h"
 
-int main(int argc, char *argv[]) {
-    run(argc,argv);
-    return 0;
+int main(int argc, char *argv[])
+{
+    QApplication a(argc, argv);
+    AuthDialog auth;
+    if (auth.exec() == QDialog::Accepted) {
+        MainWindow w;
+        w.show();
+        return a.exec();
+    } else {
+        return 0;
+    }
 }
 
 
-//main пустой, интерфейс в отдельный файл +
-//linkedlist - убрать из friend +
-//обработка ошибок - создать класс ошибок (код ошибки, текст ошибки)+
-//shape exception - другое название +
-//function_for_map -> MapUtils +
-//тесты оформлены странно, вынести в отдельные функции+
-//отделить интерфейс от реализации (ввверху интерфейс касса, внизу реализация методов +
-//метод врзвращает константную ссылку на элемент +
-
-
-//интерфейс
-//при нажатии на пос-ть - выводить ее +
-//zip - вывод на экран (можно использовать флаг)
-//
+// В тесты сделать чтоб добавилось больше элементов чем размер блока

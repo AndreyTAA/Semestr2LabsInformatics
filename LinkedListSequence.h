@@ -14,6 +14,7 @@ public:
     LinkedListSequence();
     LinkedListSequence(int size, T defaultValue);
     LinkedListSequence(T *items, int count);
+    LinkedListSequence(int size);
     LinkedListSequence(const LinkedListSequence<T> &other);
     LinkedListSequence(const LinkedList<T> &list);
     ~LinkedListSequence() = default;
@@ -39,6 +40,9 @@ public:
     Sequence<T> *Where(std::function<bool(const T &)> predicate) const override;
     Sequence<T> *Concat(Sequence<T> *other) const override;
     void Slice(int start, int count, Sequence<T> *insertSequence = nullptr) override;
+    void Sort() override;
+    int FindSubsequence(const Sequence<T>& pattern) const override;
+    void Merge(const Sequence<T>& other) override;
 
     void printSeq() const;
 
@@ -82,6 +86,13 @@ LinkedListSequence<T>::LinkedListSequence(int size, T defaultValue) {
 
 template<typename T>
 LinkedListSequence<T>::LinkedListSequence(T *items, int count) : data_(LinkedList<T>(items, count)) {}
+
+
+
+template<typename T>
+LinkedListSequence<T>::LinkedListSequence(int size) {
+    for (int i = 0; i < size; ++i) Append(T());
+}
 
 template<typename T>
 LinkedListSequence<T>::LinkedListSequence(const LinkedListSequence<T> &other) : data_(LinkedList<T>(other.data_)) {}
@@ -220,6 +231,77 @@ void LinkedListSequence<T>::Slice(int start, int count, Sequence<T> *insertSeque
     for (int i = start + count; i < length; i++) newData.push_back(data_.Get(i));
     data_ = newData;
 }
+
+
+
+
+
+template<typename T>
+void LinkedListSequence<T>::Sort() {
+    if (GetLength() <= 1) return;
+    std::vector<T> temp;
+    temp.reserve(GetLength());
+    for (int i = 0; i < GetLength(); ++i)
+        temp.push_back(Get(i));
+    std::sort(temp.begin(), temp.end());
+    for (int i = 0; i < GetLength(); ++i)
+        Set(i, temp[i]);
+}
+
+template<typename T>
+int LinkedListSequence<T>::FindSubsequence(const Sequence<T>& pattern) const{
+    int lengthOfPattern = pattern.GetLength();
+    int startIndex = 0;
+
+    while (startIndex+lengthOfPattern<=GetLength()){
+        bool flag=true;
+        for (int i=0;i<lengthOfPattern;i++){
+            if (pattern[i]!=this->Get(startIndex+i)){
+                flag = false;
+                break;
+            }
+        }
+        if (flag){ return startIndex;}
+        startIndex++;
+    }
+
+    return -1;
+}
+
+template<typename T>
+void LinkedListSequence<T>::Merge(const Sequence<T>& other) {
+
+    LinkedListSequence<T> result;
+
+    int i = 0;
+    int j = 0;
+    int lenThis = GetLength();
+    int lenOther = other.GetLength();
+
+
+    while (i < lenThis && j < lenOther) {
+        if (Get(i) <= other.Get(j)) {
+            result.Append(Get(i));
+            ++i;
+        } else {
+            result.Append(other.Get(j));
+            ++j;
+        }
+    }
+
+    while (i < lenThis) {
+        result.Append(Get(i));
+        ++i;
+    }
+
+    while (j < lenOther) {
+        result.Append(other.Get(j));
+        ++j;
+    }
+
+    *this = std::move(result);
+}
+
 
 template<typename T>
 void LinkedListSequence<T>::printSeq() const {

@@ -42,6 +42,12 @@ public:
     virtual Sequence<T> *Concat(Sequence<T> *other) const = 0;
 
     virtual void Slice(int start, int count, Sequence<T> *insertSequence = nullptr) = 0;
+
+    virtual void Sort() = 0;
+
+    virtual int FindSubsequence(const Sequence<T>& pattern) const = 0;
+
+    virtual void Merge(const Sequence<T>& other) = 0;
 };
 
 
