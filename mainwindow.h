@@ -2,39 +2,59 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
-#include <QStackedWidget>
-#include "statisticswidget.h"
-#include "wordindexwidget.h"
-#include "MonstersCorporation.h"
+#include <QThread>
+#include "tasksortworker.h"
+#include "TaskSyncWorker.h"
+#include "ArraySequence.h"
+#include <optional>
+#include <QGraphicsView>
+#include <QGraphicsScene>
 
-class HanoiWidget;
-class MatrixWidget;
-class StatisticsWidget;
-class WordIndexWidget;
-class MainWindowSequneces;
+class QTableWidget;
+class QProgressBar;
+class QCustomPlot;
+class QLineEdit;
+class QPushButton;
 
-
-class MainWindow : public QMainWindow
-{
+class MainWindow : public QMainWindow {
     Q_OBJECT
+
 public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
 
 private slots:
-    void showHanoiPage();
-    void showMatrixPage();
+    void onSortFinished(const ArraySequence<int>& sorted);
+    void onSyncFinished(const ArraySequence<ArraySequence<std::optional<double>>>& events);
+    void onWorkerError(const QString& msg);
+
 
 private:
-    QStackedWidget *stackedWidget;
-    HanoiWidget *hanoiWidget;
-    MatrixWidget *MatrixCalculatorWidget;
-    StatisticsWidget *statisticsWidget;
-    WordIndexWidget *wordIndexWidget;
-    MainWindowSequences *sequencesWidget;
+    ArraySequence<int> currentData_;
 
+    void func(const ArraySequence<int>& data);
+    void setupUI();
+    void displaySorted(const ArraySequence<int>& data);
+    void displaySyncEvents(const ArraySequence<ArraySequence<std::optional<double>>>& events);
+    void drawHeapTree(const ArraySequence<int>& heapData);
+    QGraphicsView *treeView_;
+    QGraphicsScene *treeScene_;
+    QThread sortThread_;
+    TaskSortWorker *sortWorker_;
+    QThread syncThread_;
+    TaskSyncWorker *syncWorker_;
+
+    QTableWidget *sortTable_;
+    QProgressBar *progressBar_;
+    QTableWidget *syncTable_;
+    QCustomPlot *plot_;
+    QLineEdit *manualEdit_;
+    QPushButton *sortBtn_;
+    QPushButton *loadFileBtn_;
+    QLineEdit *numStreamsEdit_;
+    QLineEdit *eventsEdit_;
+    QLineEdit *tauEdit_;
+    QPushButton *syncBtn_;
 };
 
 #endif // MAINWINDOW_H
-
-
